@@ -1,0 +1,10 @@
+# Input data (download separately, see README)
+data/
+ad_data.csv
+*.csv.zip
+
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
